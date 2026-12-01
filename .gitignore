@@ -1,0 +1,14 @@
+# Node
+node_modules/
+package-lock.json
+# Rendus temporaires de vérification
+pp-*.jpg
+pg-*.jpg
+chk-*.jpg
+syn-*.jpg
+fin-*.jpg
+hi-*.jpg
+*.pdf
+*.tmp
+.DS_Store
+soffice.py
